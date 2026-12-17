@@ -1,0 +1,16 @@
+{
+  "uuid": "opencode-launcher@local",
+  "name": "OpenCode Launcher",
+  "description": "Запускает opencode в терминальном окне по кнопке в верхней панели или по сочетанию клавиш.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.opencode-launcher",
+  "version": 1
+}

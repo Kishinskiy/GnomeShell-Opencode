@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.opencode-launcher"
+          path="/org/gnome/shell/extensions/opencode-launcher/">
+    <key name="terminal" type="s">
+      <choices>
+        <choice value="auto"/>
+        <choice value="kgx"/>
+        <choice value="ptyxis"/>
+        <choice value="gnome-terminal"/>
+        <choice value="konsole"/>
+        <choice value="kitty"/>
+        <choice value="alacritty"/>
+        <choice value="xterm"/>
+        <choice value="custom"/>
+      </choices>
+      <default>'auto'</default>
+      <summary>Терминал</summary>
+      <description>Терминальный эмулятор для запуска opencode. auto — первый найденный из поддерживаемых; custom — команда из custom-terminal.</description>
+    </key>
+    <key name="custom-terminal" type="s">
+      <default>''</default>
+      <summary>Своя команда терминала</summary>
+      <description>Команда запуска терминала до аргументов оболочки, например: foot -e или wezterm start --. Используется при terminal=custom.</description>
+    </key>
+    <key name="command" type="s">
+      <default>'opencode'</default>
+      <summary>Команда</summary>
+      <description>Команда, запускаемая в терминале.</description>
+    </key>
+    <key name="working-directory" type="s">
+      <default>''</default>
+      <summary>Рабочая папка</summary>
+      <description>Рабочая папка для opencode. Пустое значение — домашняя папка.</description>
+    </key>
+    <key name="keep-open" type="b">
+      <default>false</default>
+      <summary>Оставлять терминал открытым</summary>
+      <description>После завершения команды оставлять терминал открытым с интерактивной оболочкой.</description>
+    </key>
+    <key name="show-label" type="b">
+      <default>true</default>
+      <summary>Показывать подпись на панели</summary>
+      <description>Показывать рядом со значком в верхней панели подпись «OpenCode».</description>
+    </key>
+    <key name="launch-shortcut" type="as">
+      <default>['&lt;Super&gt;&lt;Alt&gt;o']</default>
+      <summary>Сочетание клавиш для запуска</summary>
+      <description>Сочетание клавиш для запуска OpenCode. Пустой список отключает сочетание.</description>
+    </key>
+  </schema>
+</schemalist>
